@@ -11,8 +11,8 @@ Aspiring AI/ML Engineer passionate about building real-world ML solutions.
 **Tools:** Git, GitHub, Jupyter Notebook  
 
 ## 📌 Featured Projects
-- House Price Prediction
-- Student Performance Prediction
+- **House Price Prediction:** Built and deployed a classification model (94%+ accuracy) to predict student performance using Python, Scikit-learn, and Streamlit.
+- **Student Performance Prediction:** Designed and deployed a regression model to estimate house prices, achieving strong performance based on RMSE and R² evaluation metrics.
 
 ## 🌱 Currently Learning
 Deep Learning & Model Optimization
