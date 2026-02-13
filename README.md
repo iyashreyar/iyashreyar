@@ -2,10 +2,16 @@
 Aspiring AI/ML Engineer passionate about building real-world ML solutions.
 
 ## 🚀 Tech Stack
-Python | Scikit-learn | Pandas | NumPy | Streamlit | SQL
+
+**Programming:** Python, SQL  
+**Machine Learning:** Scikit-learn, XGBoost, TensorFlow  
+**Data Analysis & Processing:** Pandas, NumPy, Feature Engineering, Exploratory Data Analysis (EDA)  
+**Visualization:** Matplotlib, Seaborn  
+**Deployment:** Streamlit, Flask  
+**Tools:** Git, GitHub, Jupyter Notebook  
 
 ## 📌 Featured Projects
-- House Price Prediction (ML + Deployment)
+- House Price Prediction
 - Student Performance Prediction
 
 ## 🌱 Currently Learning
