@@ -15,4 +15,4 @@ Aspiring AI/ML Engineer passionate about building real-world ML solutions.
 - **Student Performance Prediction:** Designed and deployed a regression model to estimate house prices, achieving strong performance based on RMSE and R² evaluation metrics.
 
 ## 🌱 Currently Learning
-Deep Learning & Model Optimization
+Deep Learning & Model Optimization, Data Structures & Algorithms
